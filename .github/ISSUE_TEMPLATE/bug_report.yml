@@ -1,0 +1,48 @@
+name: Reportar bug ou dar feedback
+description: Algo quebrou, travou ou ficou estranho? Conte pra gente.
+labels: ["beta"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Obrigado por testar o Ashenvault! Quanto mais detalhe, mais rápido a gente corrige.
+  - type: input
+    id: version
+    attributes:
+      label: Versão do jogo
+      description: Aparece no menu inicial ("Beta v...") e é o nome da release que você baixou.
+      placeholder: v0.1
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Sistema
+      options: [Windows, Linux]
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Classe e onde aconteceu
+      placeholder: "Mago, capítulo 2 / Atlas tier 5 / acampamento (Forja)"
+  - type: textarea
+    id: what
+    attributes:
+      label: O que aconteceu
+      description: E o que você esperava que acontecesse.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Como repetir
+      placeholder: "1. ...\n2. ...\n3. ..."
+  - type: textarea
+    id: log
+    attributes:
+      label: Log do jogo (se for travamento ou erro)
+      description: |
+        Anexe o arquivo `Player.log` (arraste para cá).
+        Windows: `%USERPROFILE%\AppData\LocalLow\Obelisko Game Studio\Ashenvault\Player.log`
+        Linux: `~/.config/unity3d/Obelisko Game Studio/Ashenvault/Player.log`
