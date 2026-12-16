@@ -73,8 +73,8 @@ Isto é o que queremos construir. **Pode mudar e não há data.**
 
 O progresso fica em arquivos locais. Faça backup antes de atualizar de versão, porque no beta ainda pode ser preciso resetar saves.
 
-- Windows: `%USERPROFILE%\AppData\LocalLow\DefaultCompany\Ashenvault`
-- Linux: `~/.config/unity3d/DefaultCompany/Ashenvault`
+- Windows: `%USERPROFILE%\AppData\LocalLow\Obelisko Game Studio\Ashenvault`
+- Linux: `~/.config/unity3d/Obelisko Game Studio/Ashenvault`
 
 ## Sobre o beta
 
@@ -83,7 +83,7 @@ O progresso fica em arquivos locais. Faça backup antes de atualizar de versão,
 
 ## Licença e uso
 
-© 2026 Vinícios Henriques. **Todos os direitos reservados.** O beta é gratuito para jogar e testar. Não é permitido redistribuir, revender, modificar ou extrair os arquivos do jogo sem autorização. Versões futuras poderão ser pagas. Os créditos de terceiros abaixo seguem as licenças de cada um.
+© 2026 Obelisko Game Studio. **Todos os direitos reservados.** O beta é gratuito para jogar e testar. Não é permitido redistribuir, revender, modificar ou extrair os arquivos do jogo sem autorização. Versões futuras poderão ser pagas. Os créditos de terceiros abaixo seguem as licenças de cada um.
 
 ## Créditos
 
