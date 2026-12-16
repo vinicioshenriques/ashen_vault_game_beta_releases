@@ -79,7 +79,9 @@ O progresso fica em arquivos locais. Faça backup antes de atualizar de versão,
 ## Sobre o beta
 
 - **Esperado:** bugs, desbalanceamento (classes e habilidades ainda estão sendo ajustadas), interface provisória e sem toque/celular
-- **Quer ajudar?** Abra uma [issue](../../issues) com: o que aconteceu, a classe e o capítulo (ou tier do mapa), e a versão (a tag da release). Se puder, anexe o arquivo de log do jogo.
+- **Quer ajudar?** Abra uma [issue](../../issues/new/choose) e preencha o formulário: versão (aparece no menu, "Beta v..."), sistema, classe e onde aconteceu, o que aconteceu e como repetir.
+- **Travou ou deu erro?** Anexe o `Player.log` do jogo: no Windows fica em `%USERPROFILE%\AppData\LocalLow\Obelisko Game Studio\Ashenvault\Player.log` e no Linux em `~/.config/unity3d/Obelisko Game Studio/Ashenvault/Player.log`.
+- **Atualizações:** o jogo avisa no menu inicial quando sai uma versão nova; é só baixar a release mais recente aqui.
 
 ## Licença e uso
 
