@@ -52,8 +52,8 @@ Isto é o que queremos construir. **Pode mudar e não há data.**
 
 1. Baixe o zip da sua plataforma na [página de Releases](../../releases) (Windows ou Linux, 64 bits).
 2. Extraia numa pasta.
-3. **Windows:** rode `Topdown.exe`. O Windows pode avisar que o app não é reconhecido (o jogo não é assinado); clique em *Mais informações* e *Executar assim mesmo*.
-   **Linux:** `chmod +x Topdown.x86_64` e depois `./Topdown.x86_64`.
+3. **Windows:** rode `Ashenvault.exe`. O Windows pode avisar que o app não é reconhecido (o jogo não é assinado); clique em *Mais informações* e *Executar assim mesmo*.
+   **Linux:** `chmod +x Ashenvault.x86_64` e depois `./Ashenvault.x86_64`.
 
 ### Controles
 
@@ -73,8 +73,8 @@ Isto é o que queremos construir. **Pode mudar e não há data.**
 
 O progresso fica em arquivos locais. Faça backup antes de atualizar de versão, porque no beta ainda pode ser preciso resetar saves.
 
-- Windows: `%USERPROFILE%\AppData\LocalLow\DefaultCompany\topdown_unity`
-- Linux: `~/.config/unity3d/DefaultCompany/topdown_unity`
+- Windows: `%USERPROFILE%\AppData\LocalLow\DefaultCompany\Ashenvault`
+- Linux: `~/.config/unity3d/DefaultCompany/Ashenvault`
 
 ## Sobre o beta
 
@@ -97,4 +97,4 @@ Modelos 3D provisórios do pacote **KayKit** (Kay Lousberg, licença CC0). Efeit
 
 **Expect:** bugs, unbalanced numbers, placeholder art, Windows and Linux (64-bit) only. Planned, with no dates: co-op, player market and seasonal leagues (online), original art, more content.
 
-**Play:** download the zip for your OS from [Releases](../../releases), extract it, and run `Topdown.exe` (Windows) or `./Topdown.x86_64` (Linux, after `chmod +x`). Bug reports: open an [issue](../../issues). Keyboard + mouse or gamepad; see the controls table above.
+**Play:** download the zip for your OS from [Releases](../../releases), extract it, and run `Ashenvault.exe` (Windows) or `./Ashenvault.x86_64` (Linux, after `chmod +x`). Bug reports: open an [issue](../../issues). Keyboard + mouse or gamepad; see the controls table above.
